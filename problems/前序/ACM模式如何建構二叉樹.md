@@ -317,7 +317,7 @@ def construct_binary_tree(nums: []) -> TreeNode:
 
 
 
-# 演算法：中序橫過二元樹
+# 演算法：中序遍歷二元樹
 
 class Solution:
     def __init__(self):
@@ -332,7 +332,7 @@ class Solution:
 
 
 
-# 驗證建立二元樹的有效性，二元排序樹的中序橫過應為順序排列
+# 驗證建立二元樹的有效性，二元排序樹的中序遍歷應為順序排列
 
 test_tree = [3, 1, 5, -1, 2, 4 ,6]
 root = construct_binary_tree(test_tree)

@@ -93,7 +93,7 @@
 | child node | 子節點 | 子節點 | 18 |
 | condition | 條件 | 條件；情況 | 18 |
 | hash | 雜湊 | 雜湊；散列 | 18 |
-| inorder traversal | 中序橫過 | 中序橫過 | 18 |
+| inorder traversal | 中序遍歷 | 中序橫過 | 18 |
 | column | 行 | 欄；行；直行；縱行 | 17 |
 | default | 預設 | 預設；內定 | 17 |
 | directed graph | 有向圖 | 有向圖 | 17 |
