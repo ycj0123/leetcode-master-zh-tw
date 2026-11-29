@@ -163,7 +163,7 @@
 | reference | 參考 | 參考資料；參考 | 7 |
 | server | 伺服器 | 伺服器 | 7 |
 | solution | 解 | 解；解答 | 7 |
-| sparse graph | 數量很小的時候 | 稀疏圖形 | 7 |
+| sparse graph | 稀疏圖形 | 稀疏圖形 | 7 |
 | test data | 測試資料 | 測試資料 | 7 |
 | while loop | 迴圈 | 狀況循環 | 7 |
 | anagram | 迴文 | 迴文 | 6 |
@@ -220,7 +220,7 @@
 | monotonic | 單調 | 單調 | 4 |
 | out degree | 外度數 | 外度數 | 4 |
 | overflow | 溢位 | 溢位；超限 | 4 |
-| package | 我們在做專案安裝套件 | 包；套裝軟體；組件；程式包 | 4 |
+| package | 套件 | 包；套裝軟體；組件；程式包 | 4 |
 | prefix | 前綴 | 前置；前綴 | 4 |
 | programmer | 程式設計師 | 程式設計師；程式師 | 4 |
 | readability | 可讀性 | 可讀性 | 4 |
@@ -248,7 +248,7 @@
 | logic | 邏輯 | 邏輯 | 3 |
 | module | 模組 | 模組；程式區塊 | 3 |
 | preprocessing | 預處理 | 預處理 | 3 |
-| process | 也要執行電腦的各種處理程序 | 處理；過程 | 3 |
+| process | 處理程序 | 處理；過程 | 3 |
 | reverse Polish notation | 反波蘭記法 | 反波蘭記法；逆Polish記法 | 3 |
 | script | 腳本 | 手跡；劇本；原本；腳本 | 3 |
 | separator | 插入分隔符 | 分離符；分離器 | 3 |
@@ -256,7 +256,7 @@
 | stack bottom | 堆疊底端 | 堆疊底端 | 3 |
 | struct | 構 | 構 | 3 |
 | symbol table | 符號表 | 符號表 | 3 |
-| thread | 程式裡還有不同的處理程序執行緒 | 線；穿線；引線 | 3 |
+| thread | 執行緒 | 線；穿線；引線 | 3 |
 | unordered | 無序的 | 無序的 | 3 |
 | A* algorithm | 演算法 | A*演算法 | 2 |
 | addressing | 定址 | 定址 | 2 |
@@ -265,7 +265,7 @@
 | Bellman-Ford algorithm | 福特演算法 | 貝爾曼－福特演算法 | 2 |
 | bracket | 括號 | 括號；支架 | 2 |
 | brute force searching | 蠻力搜尋 | 蠻力搜尋 | 2 |
-| client | 檔案後面就是要放我們客戶端 | 客戶 | 2 |
+| client | 客戶 | 客戶 | 2 |
 | comment | 註解 | 註解；說明；意見 | 2 |
 | data | 資料 | 資料；數據 | 2 |
 | directed tree | 有向樹 | 有向樹 | 2 |
@@ -301,7 +301,7 @@
 | type | 類型 | 類型；型式 | 2 |
 | upper bound | 上界 | 上界；上限 | 2 |
 | width | 寬度 | 寬度 | 2 |
-| accept | 所以這也是為什麼很多同學通過 | 接受 | 1 |
+| accept | 通過 | 接受 | 1 |
 | arithmetic expression | 算術表式 | 算術表式 | 1 |
 | asymptotic time complexity | 漸近時間複雜度 | 漸近時間複雜度 | 1 |
 | attribute | 屬性 | 屬性 | 1 |
@@ -327,22 +327,22 @@
 | connected subgraph | 連接子圖 | 連接子圖 | 1 |
 | connectivity | 連通性 | 連接性 | 1 |
 | control statement | 控制陳述式 | 控制敘述 | 1 |
-| cycle | 說明如果連上這條邊圖中會出現環 | 循環；週期 | 1 |
+| cycle | 循環 | 循環；週期 | 1 |
 | data consistency | 資料一致性 | 資料一致性 | 1 |
 | data type | 資料類型 | 資料類型 | 1 |
 | denominator | 分母 | 分母 | 1 |
 | descending order | 遞降次序 | 遞降次序 | 1 |
-| dimension | 判斷棋盤是否合法有如下三個維度 | 維；尺度 | 1 |
-| disconnected graph | 則為非連接圖 | 不連接圖形 | 1 |
+| dimension | 維度 | 維；尺度 | 1 |
+| disconnected graph | 不連接圖 | 不連接圖形 | 1 |
 | distributed system | 分散式系統 | 分散式系統 | 1 |
-| divide and conquer | 也可以說是分治法 | 分治[法] | 1 |
+| divide and conquer | 分治法 | 分治[法] | 1 |
 | empty graph | 空圖 | 空圖 | 1 |
 | empty stack | 空堆疊 | 空堆疊 | 1 |
 | encapsulation | 封裝 | 封閉；封裝 | 1 |
 | encoding | 編碼 | 編碼 | 1 |
 | Euclidean distance | 歐幾里德距離 | 歐幾里德距離 | 1 |
 | exhaustive search | 竭盡式搜尋 | 徹查；竭盡式搜尋 | 1 |
-| hashing | 就要考慮雜湊法 | 散列定址法 | 1 |
+| hashing | 雜湊法 | 散列定址法 | 1 |
 | header file | 標頭檔 | 標頭檔案 | 1 |
 | height-balanced binary search tree | 高度平衡二元搜尋樹 | 高度平衡二元搜尋樹 | 1 |
 | heuristic function | 試探函數 | 試探函數 | 1 |
@@ -368,8 +368,8 @@
 | map | 映射 | 映射；映成表；地區圖；圖解；映像；標定（網）；圖；圖像；變換；變址 | 1 |
 | mathematical induction | 數學歸納法 | 數學歸納法 | 1 |
 | member variable | 成員變數 | 成員變數 | 1 |
-| memory leak | 很可能會因一些錯誤的程式碼寫法而導致記憶體洩漏 | 記憶體漏失 | 1 |
-| modulo | 我們會再對數值做一個取模 | 模數 | 1 |
+| memory leak | 記憶體漏失 | 記憶體漏失 | 1 |
+| modulo | 模數 | 模數 | 1 |
 | monotonically increasing | 單調增加 | 單調增加 | 1 |
 | name space | 名稱空間 | 名稱空間 | 1 |
 | necessary and sufficient condition | 必要及充分條件 | 必要及充分條件 | 1 |
