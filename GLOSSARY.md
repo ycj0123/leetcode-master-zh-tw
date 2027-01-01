@@ -28,7 +28,7 @@
 | solution set | 解集 | 參考樂詞網 solution（解）＋set（集） | 5 (3) |
 | union by rank | 按秩合併 | 互斥集（並查集）台灣慣用譯名 | 5 (1) |
 | auxiliary array | 輔助陣列 | 參考樂詞網 auxiliary（輔助）＋array（陣列） | 4 (2) |
-| longest increasing subsequence | 最長遞增次序列 | 參考樂詞網 subsequence（次序列） | 4 (2) |
+| longest increasing subsequence | 最長遞增子序列 | 自訂譯名（樂詞網原譯 subsequence 為「次序列」） | 4 (2) |
 | container adapter | 容器配接器 | 參考樂詞網 container（容器）＋adapter（配接器） | 4 (3) |
 | Chebyshev distance | 切比雪夫距離 | 參考樂詞網 distance（距離）＋台灣數學譯名 | 4 (1) |
 | negative cycle | 負環 | 負權重環簡稱 | 4 (2) |

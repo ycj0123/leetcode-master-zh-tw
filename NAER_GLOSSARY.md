@@ -69,7 +69,7 @@
 | container | 容器 | 容器 | 23 |
 | duplicate | 重複 | 重複 | 23 |
 | global optimum | 總體最佳 | 總體最佳 | 23 |
-| subsequence | 次序列 | 次序列 | 23 |
+| subsequence | 子序列 | 次序列 | 23 |
 | boundary | 邊界 | 邊界；界限 | 22 |
 | disjoint set | 互斥集 | 互斥集 | 22 |
 | head node | 頭節點 | 頭節點 | 22 |
@@ -174,7 +174,7 @@
 | empty string | 空字串 | 零長度字串；空字串 | 6 |
 | Fibonacci sequence | 斐波那契序列 | 斐波那契序列 | 6 |
 | infinite recursion | 無限遞迴 | 無限遞迴 | 6 |
-| longest common subsequence | 最長公用次序列 | 最長公用次序列 | 6 |
+| longest common subsequence | 最長公用子序列 | 最長公用次序列 | 6 |
 | lowest common ancestor | 最低共用源始 | 最低共用源始 | 6 |
 | perfect square | 完全平方 | 完全平方 | 6 |
 | rectangle | 矩形 | 矩形 | 6 |
